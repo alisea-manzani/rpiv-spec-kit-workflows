@@ -1,0 +1,50 @@
+{
+	"name": "rpiv-spec-kit-workflows",
+	"version": "0.1.0",
+	"description": "Pi package registering the `spec-build` (v2.0.0) and `spec-bug` (v1.0.0) rpiv workflows as built-ins — one /wf trigger drives the full spec-kit lifecycle",
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"workflow",
+		"spec-kit"
+	],
+	"pi": {
+		"extensions": [
+			"./src/extension.ts"
+		]
+	},
+	"type": "module",
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"lint": "eslint . --ext .ts && prettier --check .",
+		"format": "prettier --write .",
+		"test": "vitest run"
+	},
+	"files": [
+		"src/",
+		"docs/spec-build.md",
+		"docs/spec-bug.md",
+		"README.md"
+	],
+	"dependencies": {
+		"@juicesharp/rpiv-workflow": "^2.16.0"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*",
+		"typebox": "*"
+	},
+	"devDependencies": {
+		"@types/node": "^22.10.0",
+		"@typescript-eslint/eslint-plugin": "^8.18.0",
+		"@typescript-eslint/parser": "^8.18.0",
+		"eslint": "^8.57.1",
+		"eslint-config-prettier": "^9.1.0",
+		"prettier": "^3.4.0",
+		"typebox": "^1.4.8",
+		"typescript": "^5.7.0",
+		"vitest": "^2.1.0"
+	}
+}

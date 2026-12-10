@@ -1,0 +1,32 @@
+# Dependencies / build output
+node_modules/
+dist/
+build/
+coverage/
+*.tgz
+
+# Logs & env
+*.log
+.env
+.env.*
+
+# Test output
+coverage/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Rpiv workflow artefacts
+# workflow config IS version-controlled (see rpiv-workflow docs: legacy layouts)
+.rpiv/
+!.rpiv/workflows/config.ts
+
+# Extension system
+.specify/extensions/.cache/
+.specify/extensions/.backup/
+.specify/extensions/*/local-config.yml
